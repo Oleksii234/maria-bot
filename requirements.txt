@@ -1,0 +1,4 @@
+aiogram==3.22.0  # новее не работает на Python 3.11.2
+python-dotenv>=1.0
+aiosqlite>=0.20
+tzdata>=2024.1  # часовые пояса на Windows

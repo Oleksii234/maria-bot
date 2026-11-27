@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.db
+.pytest_cache/
+backups/
+.env.test
+__pycache__/
+.env.*
+!.env.example
+DEPLOY.local.md
+
+# private working notes
+CLAUDE.md
+.claude/
+.idea/
