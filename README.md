@@ -28,6 +28,14 @@ time and income. The bot records each agreed lesson and handles the reminders.
 - Reminders **24 h** and **2 h** before the lesson, with ✅ *I'll come* / ❌ *Can't make it* buttons
 - 📅 "My lessons" button
 
+## Screenshots
+
+| Tutor: adding a lesson | Student: reminder with one-tap answer |
+|---|---|
+| <img src="docs/add-lesson.png" width="300" alt="The tutor picks the lesson day with buttons"> | <img src="docs/reminder.png" width="300" alt="Reminder in Czech with buttons: I'll come / I can't"> |
+
+<sub>Test bot with a made-up student; one account plays both the tutor and the student.</sub>
+
 ## Tech stack
 
 - **Python 3.11+**, **aiogram 3** (async Telegram framework, FSM for multi-step dialogs)
